@@ -1,0 +1,96 @@
+# NABTA Knowledge Base for Algerian Agriculture
+
+## Tomato Diseases (الطماطم)
+
+### Late Blight (البياض المتأخر)
+Symptoms: Dark lesions on leaves, white fuzzy growth on underside
+Treatment: Apply copper fungicide, remove infected leaves
+Prevention: Resistant varieties, avoid overhead watering
+
+### Early Blight (البياض المبكر)
+Symptoms: Brown spots with concentric rings, yellowing leaves
+Treatment: Chlorothalonil or mancozeb fungicides
+Prevention: Crop rotation, mulch around plants
+
+## Potato Diseases (البطاطا)
+
+### Late Blight (البياض المتأخر)
+Symptoms: Black lesions on leaves, tuber rot
+Treatment: Metalaxyl fungicide, destroy infected plants
+Prevention: Certified seed potatoes, proper spacing
+
+## Wheat Diseases (القمح)
+
+### Stem Rust (صدأ الساق)
+Symptoms: Orange-red pustules on stems and leaves
+Treatment: Tebuconazole fungicide
+Prevention: Resistant varieties, avoid excess nitrogen
+
+## Date Palm (النخيل)
+
+### Bayoud Disease (بيوض)
+Symptoms: Fronds turn silver, then brown, internal reddening
+Treatment: No cure, remove infected palms
+Prevention: Resistant varieties only, quarantine new palms
+
+## Olive (الزيتون)
+
+### Peacock Spot (طاووس الزيتون)
+Symptoms: Dark spots with yellow halos on leaves
+Treatment: Copper fungicide in autumn and spring
+Prevention: Prune for air circulation, remove fallen leaves
+
+## General Fertilizer Guidelines
+
+### Nitrogen (N)
+Wheat: 120-150 kg/ha
+Tomatoes: 150 kg/ha
+Potatoes: 180 kg/ha
+Olive: 500-700 g per tree
+Date Palm: 1000-1500 g per tree
+
+### Phosphorus (P)
+Wheat: 60 kg/ha
+Tomatoes: 100 kg/ha
+Potatoes: 120 kg/ha
+
+### Potassium (K)
+Wheat: 40 kg/ha
+Tomatoes: 150 kg/ha
+Potatoes: 200 kg/ha
+
+## Irrigation Requirements
+
+Wheat: 400-500 mm per season
+Tomatoes: 400-600 mm per season
+Potatoes: 500-700 mm per season
+Date Palm: 1000-1500 mm annually
+Olive: 500-700 mm annually
+
+## Planting Calendar for Algeria
+
+Wheat: November-December
+Tomatoes: February-March
+Potatoes: January-February
+Onions: October-November
+Peppers: February-April
+Date Palm: March-April
+Olive: March-April
+Citrus: March-April
+
+## Common Q&A in Darija
+
+### Question: شنو هو أحسن وقت لزراعة الطماطم؟
+Answer: أفضل وقت لزراعة الطماطم في الجزائر هو فيفري ومارس. تأكد من درجة حرارة التربة تكون فوق 15 درجة.
+
+### Question: How to treat potato blight?
+Answer: For potato late blight, apply metalaxyl fungicide immediately. Remove and destroy infected plants. Use certified disease-free seed potatoes for next season.
+
+### Question: كم مرة نسقي القمح؟
+Answer: القمح يحتاج تقريبا 400-500 مم من الماء خلال الموسم. أفضل طريقة هي الري عند الزراعة وعند مرحلة التفرع.
+
+### Question: ما هو علاج البياض المتأخر في الطماطم؟
+Answer: استخدم مبيد فطري نحاسي. أزل الأوراق المصابة. تأكد من تهوية جيدة بين النباتات. لا تروي الأوراق من فوق.
+
+### Question: كيف نعتني بالزيتون في الربيع؟
+Answer: في الربيع، قم بتقليم الأشجار، أضف سماد نيتروجيني، ورش مبيد نحاسي للوقاية من طاووس الزيتون.
